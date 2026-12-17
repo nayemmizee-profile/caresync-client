@@ -2,9 +2,9 @@ import { betterAuth } from "better-auth";
 import { mongodbAdapter } from "@better-auth/mongo-adapter";
 import { MongoClient } from "mongodb";
 
-const uri = process.env.MONGODB_URI || "mongodb://127.0.0.1:27017/caresync";
+const uri = process.env.MONGODB_URI || "mongodb://127.0.0.1:27017/CareSync";
 const client = new MongoClient(uri);
-const db = client.db(process.env.MONGODB_DB || "caresync");
+const db = client.db(process.env.MONGODB_DB || "CareSync");
 
 // Per the official MongoDB adapter docs: pass `client` so transactions are
 // enabled on replica sets / sharded clusters (MongoDB Atlas). A standalone
