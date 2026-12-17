@@ -76,12 +76,12 @@ export default async function DoctorProfile({ params }: { params: Promise<{ id: 
                 <dd style={{ margin: "2px 0 0", fontWeight: 700 }}>{doctor.clinic || "—"}</dd>
               </div>
               <div>
-                <dt className="meta">BMDC registration</dt>
+                <dt className="meta">Approbation (Ärztekammer)</dt>
                 <dd style={{ margin: "2px 0 0", fontWeight: 700 }}>{doctor.license || "On file"}</dd>
               </div>
               <div>
                 <dt className="meta"><Languages size={14} /> Languages</dt>
-                <dd style={{ margin: "2px 0 0", fontWeight: 700 }}>{(doctor.languages || ["English", "Bangla"]).join(", ")}</dd>
+                <dd style={{ margin: "2px 0 0", fontWeight: 700 }}>{(doctor.languages || ["Deutsch", "English"]).join(", ")}</dd>
               </div>
               <div>
                 <dt className="meta"><Video size={14} /> Consultation modes</dt>

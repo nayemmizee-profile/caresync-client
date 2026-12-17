@@ -52,9 +52,9 @@ export async function downloadReceipt(opts: {
   y += 4;
   doc.setFontSize(14); doc.setFont("helvetica", "bold");
   doc.text("Fee breakdown", 14, y); y += 10; doc.setFontSize(11);
-  row("Consultation fee", `BDT ${fee.toLocaleString()}`);
-  row("Platform fee", "BDT 0");
-  row("Total paid", `BDT ${fee.toLocaleString()}`);
+  row("Consultation fee", `${fee.toLocaleString("de-DE")} EUR`);
+  row("Platform fee", "0 EUR");
+  row("Total paid", `${fee.toLocaleString("de-DE")} EUR`);
   y += 2;
   row("Payment status", tx?.status || a?.paymentStatus || "");
   row("Transaction ID", tx?.transactionId || a?.transactionId || "");
@@ -65,7 +65,7 @@ export async function downloadReceipt(opts: {
   doc.setFontSize(9); doc.setTextColor(100, 116, 139);
   doc.text("This receipt confirms payment for the consultation booked through CareSync.", 14, y); y += 5;
   doc.text("Please arrive 10 minutes early for in-person visits, or join the video call at your slot time.", 14, y); y += 5;
-  doc.text("CareSync does not replace emergency services. In an emergency call 999.", 14, y);
+  doc.text("CareSync does not replace emergency services. In an emergency call 112.", 14, y);
 
   doc.save(`caresync-receipt-${(tx?.transactionId || a?._id || "invoice").toString()}.pdf`);
 }

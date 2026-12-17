@@ -62,7 +62,7 @@ export default function AiPage() {
 
         <div className="alert alert-info">
           <ShieldAlert size={19} style={{ flex: "none", marginTop: 1 }} />
-          <span>AI recommendations are general information only and <b>do not replace professional medical advice, diagnosis or treatment</b>. Severe or sudden symptoms? Go to emergency care or call <b>999</b>.</span>
+          <span>AI recommendations are general information only and <b>do not replace professional medical advice, diagnosis or treatment</b>. Severe or sudden symptoms? Go to emergency care (Notaufnahme) or call <b>112</b>.</span>
         </div>
 
         <div className="chips">
@@ -115,7 +115,7 @@ export default function AiPage() {
             {result.urgency.startsWith("Urgent") && (
               <div className="alert alert-error" style={{ marginTop: 14 }}>
                 <AlertTriangle size={18} style={{ flex: "none" }} />
-                <span>These symptoms may need urgent care. Please visit the nearest emergency department or call 999 now — then book a follow-up with a {result.department} specialist.</span>
+                <span>These symptoms may need urgent care. Please visit the nearest emergency department (Notaufnahme) or call 112 now — then book a follow-up with a {result.department} specialist.</span>
               </div>
             )}
 
@@ -139,7 +139,7 @@ export default function AiPage() {
               <p className="meta" style={{ marginTop: 12 }}>
                 No verified {result.department} specialists are listed yet —{" "}
                 <Link href={`/doctors?specialty=${encodeURIComponent(result.department)}`} style={{ color: "var(--brand)", fontWeight: 700 }}>browse the department</Link>{" "}
-                or try General Medicine for a first assessment.
+                or try Allgemeinmedizin for a first assessment.
               </p>
             )}
             <p className="meta" style={{ fontSize: 12.5, marginTop: 16 }}>{result.disclaimer}</p>

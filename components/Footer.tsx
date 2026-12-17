@@ -25,9 +25,9 @@ export default function Footer() {
                 replaces professional medical advice, diagnosis or emergency care.
               </small>
             </p>
-            <p><small><Phone size={13} style={{ verticalAlign: -2 }} /> Support: +880 1700-000000 · Emergency: 999</small></p>
+            <p><small><Phone size={13} style={{ verticalAlign: -2 }} /> Support: +49 30 9050 0000 · Emergency: 112</small></p>
             <p><small><Mail size={13} style={{ verticalAlign: -2 }} /> support@caresync.com</small></p>
-            <p><small><MapPin size={13} style={{ verticalAlign: -2 }} /> House 12, Road 5, Dhanmondi, Dhaka 1205</small></p>
+            <p><small><MapPin size={13} style={{ verticalAlign: -2 }} /> Friedrichstraße 100, 10117 Berlin</small></p>
             <div className="socials">
               <a href="https://x.com" target="_blank" rel="noreferrer" aria-label="CareSync on X"><XLogo /></a>
               <a href="https://facebook.com" target="_blank" rel="noreferrer" aria-label="CareSync on Facebook"><Facebook size={17} /></a>
@@ -59,14 +59,14 @@ export default function Footer() {
             <Link href="/dashboard/patient">My Appointments</Link>
             <Link href="/profile">Profile Settings</Link>
             <Link href="/doctors">Book a Consultation</Link>
-            <Link href="/departments?specialty=Cardiology">Cardiology</Link>
-            <Link href="/departments?specialty=Pediatrics">Pediatrics</Link>
+            <Link href="/departments?specialty=Kardiologie">Kardiologie</Link>
+            <Link href="/departments?specialty=Pädiatrie">Pädiatrie</Link>
           </div>
         </div>
 
         <div className="footer-bottom">
           <small>© 2026 CareSync. All rights reserved.</small>
-          <small>Health disclaimer: In a life-threatening emergency, call 999 or go to the nearest hospital immediately.</small>
+          <small>Health disclaimer: In a life-threatening emergency, call 112 or go to the nearest hospital immediately.</small>
         </div>
       </div>
     </footer>

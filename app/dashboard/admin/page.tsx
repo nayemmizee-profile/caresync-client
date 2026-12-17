@@ -106,7 +106,7 @@ function AdminInner() {
                 <div className="bar-chart">
                   {stats!.monthlyRevenue.map((m) => (
                     <div className="bar-col" key={m.month}>
-                      <small>{bdt(m.revenue).replace("৳", "")}</small>
+                      <small>{bdt(m.revenue).replace(" €", "")}</small>
                       <div className="bar" style={{ height: `${Math.max(6, (m.revenue / maxRevenue) * 120)}px` }} />
                       <small>{m.month.slice(2)}</small>
                     </div>
@@ -140,7 +140,7 @@ function AdminInner() {
           ) : (
             <div className="tbl-wrap">
               <table className="tbl">
-                <thead><tr><th>Doctor</th><th>Specialty / City</th><th>BMDC licence</th><th>Status</th><th>Verified</th><th>Actions</th></tr></thead>
+                <thead><tr><th>Doctor</th><th>Specialty / City</th><th>Approbation</th><th>Status</th><th>Verified</th><th>Actions</th></tr></thead>
                 <tbody>
                   {doctors.map((d) => (
                     <tr key={d._id}>

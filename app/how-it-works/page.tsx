@@ -6,7 +6,7 @@ import {
 const STEPS = [
   {
     icon: Search, title: "1 · Find a verified doctor",
-    text: "Search by department, city, fee or rating. Every public profile shows a BMDC registration number and a Verified badge only after an admin checks the licence — no anonymous listings.",
+    text: "Search by department, city, fee or rating. Every public profile shows the doctor's Approbation (medical licence, Ärztekammer) and a Verified badge only after an admin checks the licence — no anonymous listings.",
     tip: "Not sure where to start? Describe your symptoms to the AI Health Assistant and it will point you to the right department.",
   },
   {

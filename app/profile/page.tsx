@@ -102,7 +102,7 @@ export default function ProfilePage() {
             <label className="field"><span>Full name</span>
               <input className="input" value={name} onChange={(e) => setName(e.target.value)} required /></label>
             <label className="field"><span>Phone number</span>
-              <input className="input" value={phone} onChange={(e) => setPhone(e.target.value)} placeholder="+880 1XXX-XXXXXX" /></label>
+              <input className="input" value={phone} onChange={(e) => setPhone(e.target.value)} placeholder="+49 30 123456" /></label>
           </div>
 
           <label className="field"><span>Profile image URL</span>

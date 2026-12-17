@@ -86,7 +86,7 @@ function RegisterInner() {
           </label>
           <label className="field">
             <span>Phone (optional)</span>
-            <input value={phone} onChange={(e) => setPhone(e.target.value)} placeholder="+880 1XXX-XXXXXX" autoComplete="tel" />
+            <input value={phone} onChange={(e) => setPhone(e.target.value)} placeholder="+49 30 123456" autoComplete="tel" />
           </label>
         </div>
 

@@ -1,15 +1,26 @@
 export const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:4000";
 
 export const DEPARTMENTS = [
-  "Cardiology",
-  "Neurology",
-  "Pediatrics",
-  "Dermatology",
-  "Orthopedics",
-  "General Medicine",
+  "Kardiologie",
+  "Neurologie",
+  "Pädiatrie",
+  "Dermatologie",
+  "Orthopädie",
+  "Allgemeinmedizin",
 ] as const;
 
-export const CITIES = ["Dhaka", "Chattogram", "Sylhet", "Khulna", "Rajshahi", "Barishal", "Cumilla"] as const;
+export const CITIES = [
+  "Berlin",
+  "München",
+  "Hamburg",
+  "Köln",
+  "Frankfurt am Main",
+  "Stuttgart",
+  "Düsseldorf",
+  "Leipzig",
+  "Hannover",
+  "Nürnberg",
+] as const;
 
 export type Doctor = {
   _id: string;
@@ -86,8 +97,11 @@ export type Transaction = {
   } | null;
 };
 
+/** German euro formatting, e.g. 1200 → "1.200 €" (name kept for compatibility). */
 export const bdt = (n?: number) =>
-  `৳${Number(n || 0).toLocaleString("en-IN")}`;
+  `${Number(n || 0).toLocaleString("de-DE")} €`;
+
+export const eur = bdt;
 
 export const appointmentStatusClass = (s: string) => {
   switch (s) {

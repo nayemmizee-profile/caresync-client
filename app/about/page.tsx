@@ -2,19 +2,19 @@ import Link from "next/link";
 import { Award, Eye, HandHeart, HeartPulse, ShieldCheck, Target } from "lucide-react";
 
 const TEAM = [
-  { name: "Prof. Dr. Ayesha Siddiqua", role: "Clinical Advisory Lead · Cardiology", initials: "AS", note: "22 years in tertiary cardiac care; leads CareSync's doctor verification standards." },
-  { name: "Dr. Mahmudul Hasan", role: "Medical Standards Advisor · Internal Medicine", initials: "MH", note: "Former hospital superintendent; oversees triage safety and escalation guidance." },
-  { name: "Nusrat Chowdhury", role: "Head of Patient Experience", initials: "NC", note: "Runs support operations, accessibility reviews and feedback loops with patients." },
-  { name: "Engr. Tanvir Rahman", role: "Platform & Data Protection", initials: "TR", note: "Responsible for secure payments, audit logging and privacy-by-design engineering." },
+  { name: "Prof. Dr. med. Claudia Berger", role: "Clinical Advisory Lead · Kardiologie", initials: "CB", note: "22 years in tertiary cardiac care at Charité; leads CareSync's doctor verification standards." },
+  { name: "Dr. med. Stefan Hoffmann", role: "Medical Standards Advisor · Innere Medizin", initials: "SH", note: "Former hospital medical director; oversees triage safety and escalation guidance." },
+  { name: "Katrin Wolf", role: "Head of Patient Experience", initials: "KW", note: "Runs support operations, accessibility reviews and feedback loops with patients." },
+  { name: "Jonas Weber", role: "Platform & Data Protection", initials: "JW", note: "Responsible for secure payments, audit logging and GDPR-by-design engineering." },
 ];
 
 const PARTNERS = [
-  ["Square Hospital Ltd.", "Dhaka"],
-  ["Labaid Diagnostic Centre", "Dhaka · Chattogram"],
-  ["Popular Diagnostics", "Nationwide branches"],
-  ["Evercare Hospital", "Dhaka"],
-  ["Ibn Sina Diagnostic & Consultation", "Dhaka"],
-  ["Chattogram Medical Centre", "Chattogram"],
+  ["Charité – Universitätsmedizin Berlin", "Berlin"],
+  ["Vivantes Netzwerk für Gesundheit", "Berlin"],
+  ["Helios Kliniken", "München · bundesweit"],
+  ["Asklepios Kliniken Hamburg", "Hamburg"],
+  ["Uniklinik Köln", "Köln"],
+  ["Universitätsklinikum Frankfurt", "Frankfurt am Main"],
 ];
 
 export default function AboutPage() {
@@ -29,7 +29,7 @@ export default function AboutPage() {
           CareSync was built to fix a familiar frustration: finding a verified specialist, understanding
           the fee before you travel, and knowing your slot is actually reserved. We combine verified
           doctor profiles, guaranteed booking slots, secure online payment and an AI-guided first step
-          into one calm, transparent platform for patients across Bangladesh.
+          into one calm, transparent platform for patients across Germany.
         </p>
 
         <div className="grid2" style={{ marginTop: 36 }}>
@@ -37,7 +37,7 @@ export default function AboutPage() {
             <div className="dept-icon"><Eye size={26} /></div>
             <h2 style={{ marginTop: 0 }}>Our vision</h2>
             <p className="meta" style={{ fontSize: 15.5, lineHeight: 1.75 }}>
-              A Bangladesh where every patient — in Dhaka or a remote upazila — can reach the right
+              A Germany where every patient — in Berlin or a rural district in Brandenburg — can reach the right
               specialist at a fair, upfront price, with records that follow them from visit to visit.
             </p>
           </section>
@@ -75,7 +75,7 @@ export default function AboutPage() {
               <ShieldCheck style={{ color: "var(--brand)" }} /> Core clinical standards
             </h3>
             {[
-              "BMDC licence verified before a doctor can accept bookings",
+              "Approbation (medical licence) verified via the Ärztekammer before a doctor can accept bookings",
               "No double-booking: slots lock the moment a consultation is confirmed",
               "Payments reconciled against transaction IDs before confirmation",
               "AI guidance always carries a safety disclaimer and emergency routing",

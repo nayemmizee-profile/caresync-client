@@ -11,7 +11,7 @@ export function DoctorAvatar({ doctor, size = 74 }: { doctor: Doctor; size?: num
   }
   return (
     <div className="avatar-dot" style={{ width: size, height: size, fontSize: size * 0.38 }}>
-      {doctor.name.replace("Dr. ", "").charAt(0).toUpperCase()}
+      {doctor.name.replace(/^Dr\. med\.\s*/, "").replace(/^Dr\.\s*/, "").charAt(0).toUpperCase()}
     </div>
   );
 }

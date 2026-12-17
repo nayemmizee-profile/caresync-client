@@ -17,20 +17,20 @@ async function featuredDoctors(): Promise<Doctor[]> {
 }
 
 const DEPT_ICONS: Record<string, typeof HeartPulse> = {
-  Cardiology: HeartPulse,
-  Neurology: Brain,
-  Pediatrics: Baby,
-  Dermatology: Sparkles,
-  Orthopedics: Bone,
-  "General Medicine": Stethoscope,
+  Kardiologie: HeartPulse,
+  Neurologie: Brain,
+  Pädiatrie: Baby,
+  Dermatologie: Sparkles,
+  Orthopädie: Bone,
+  Allgemeinmedizin: Stethoscope,
 };
 const DEPT_BLURB: Record<string, string> = {
-  Cardiology: "Heart health, BP, ECG & preventive cardiac care",
-  Neurology: "Migraine, epilepsy, stroke recovery & nerve care",
-  Pediatrics: "Newborn care, vaccination & child development",
-  Dermatology: "Skin, hair, allergy & chronic skin conditions",
-  Orthopedics: "Joint pain, sports injury & fracture follow-up",
-  "General Medicine": "Fever, diabetes follow-up & family medicine",
+  Kardiologie: "Heart health, BP, ECG & preventive cardiac care",
+  Neurologie: "Migraine, epilepsy, stroke recovery & nerve care",
+  Pädiatrie: "Newborn care, vaccination & child development",
+  Dermatologie: "Skin, hair, allergy & chronic skin conditions",
+  Orthopädie: "Joint pain, sports injury & fracture follow-up",
+  Allgemeinmedizin: "Fever, diabetes follow-up & family medicine",
 };
 
 export default async function Home() {
@@ -50,13 +50,13 @@ export default async function Home() {
             </p>
             <form className="searchbar" action="/doctors" method="get" role="search">
               <Search size={20} style={{ color: "var(--brand)", flex: "none" }} />
-              <input name="search" placeholder="Search by specialty, doctor or city — e.g. Cardiology, Dhaka" aria-label="Search specialists" />
+              <input name="search" placeholder="Search by specialty, doctor or city — e.g. Kardiologie, Berlin" aria-label="Search specialists" />
               <button className="btn btn-primary" type="submit">Search</button>
             </form>
             <p className="meta" style={{ marginTop: 14, fontSize: 13.5 }}>
               Popular:{" "}
-              <Link href="/doctors?specialty=Cardiology" style={{ color: "var(--brand)", fontWeight: 700 }}>Cardiology</Link>{" · "}
-              <Link href="/doctors?specialty=Pediatrics" style={{ color: "var(--brand)", fontWeight: 700 }}>Pediatrics</Link>{" · "}
+              <Link href="/doctors?specialty=Kardiologie" style={{ color: "var(--brand)", fontWeight: 700 }}>Kardiologie</Link>{" · "}
+              <Link href="/doctors?specialty=Pädiatrie" style={{ color: "var(--brand)", fontWeight: 700 }}>Pädiatrie</Link>{" · "}
               <Link href="/ai" style={{ color: "var(--brand)", fontWeight: 700 }}>Not sure? Ask the AI assistant</Link>
             </p>
           </div>
@@ -162,7 +162,7 @@ export default async function Home() {
             <div><b>10,000+</b><span>Consultations booked</span></div>
             <div><b>98.4%</b><span>Patient satisfaction</span></div>
             <div><b>120+</b><span>Verified specialists</span></div>
-            <div><b>64</b><span>Districts covered</span></div>
+            <div><b>40+</b><span>Cities covered</span></div>
           </div>
         </div>
       </section>
@@ -172,7 +172,7 @@ export default async function Home() {
         <div className="container">
           <div className="section-head" style={{ justifyContent: "center", textAlign: "center" }}>
             <div>
-              <h2>Trusted by patients across Bangladesh</h2>
+              <h2>Trusted by patients across Germany</h2>
               <span className="meta">Real experiences with booking, payment and follow-up care</span>
             </div>
           </div>

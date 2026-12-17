@@ -34,7 +34,7 @@ export default function ContactPage() {
           <div className="card">
             <div className="dept-icon"><Phone size={24} /></div>
             <h3 style={{ marginTop: 0 }}>Support hotline</h3>
-            <p className="meta" style={{ margin: 0 }}>+880 1700-000000<br />Sat–Thu, 9am–9pm</p>
+            <p className="meta" style={{ margin: 0 }}>+49 30 9050 0000<br />Mon–Fri, 9am–6pm</p>
           </div>
           <div className="card">
             <div className="dept-icon"><Mail size={24} /></div>
@@ -44,13 +44,13 @@ export default function ContactPage() {
           <div className="card">
             <div className="dept-icon"><MapPin size={24} /></div>
             <h3 style={{ marginTop: 0 }}>Head office</h3>
-            <p className="meta" style={{ margin: 0 }}>House 12, Road 5, Dhanmondi<br />Dhaka 1205, Bangladesh</p>
+            <p className="meta" style={{ margin: 0 }}>Friedrichstraße 100<br />10117 Berlin, Germany</p>
           </div>
           <div className="card" style={{ borderColor: "var(--danger)" }}>
             <div className="dept-icon" style={{ background: "var(--danger-soft)", color: "var(--danger)" }}><Siren size={24} /></div>
             <h3 style={{ marginTop: 0 }}>Emergency</h3>
             <p className="meta" style={{ margin: 0 }}>Life-threatening emergency?<br />
-              <b style={{ color: "var(--danger)", fontSize: 18 }}>Dial 999</b> or go to the nearest hospital.</p>
+              <b style={{ color: "var(--danger)", fontSize: 18 }}>Dial 112</b> or go to the nearest Notaufnahme (emergency department).</p>
           </div>
         </div>
 
@@ -79,9 +79,9 @@ export default function ContactPage() {
           <div>
             <iframe
               className="map-frame"
-              title="CareSync head office map — Dhanmondi, Dhaka"
+              title="CareSync head office map — Friedrichstraße, Berlin"
               loading="lazy"
-              src="https://www.openstreetmap.org/export/embed.html?bbox=90.3670%2C23.7300%2C90.3850%2C23.7480&layer=mapnik&marker=23.7390%2C90.3760"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=13.3700%2C52.5000%2C13.4400%2C52.5400&layer=mapnik&marker=52.5200%2C13.4050"
             />
             <div className="card" style={{ marginTop: 18 }}>
               <h3 style={{ marginTop: 0 }}>Before you write…</h3>
@@ -89,7 +89,7 @@ export default function ContactPage() {
                 <b>Payment issues:</b> download your PDF receipt from Payment History — it contains the
                 transaction ID our team needs.<br />
                 <b>Booking changes:</b> pending appointments can be cancelled instantly from your dashboard.<br />
-                <b>Medical urgency:</b> this form is not monitored for emergencies — always dial 999 first.
+                <b>Medical urgency:</b> this form is not monitored for emergencies — always dial 112 first.
               </p>
             </div>
           </div>

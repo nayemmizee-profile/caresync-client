@@ -18,7 +18,7 @@ type Analytics = {
 };
 
 const emptyProfile = {
-  name: "", specialty: "General Medicine", location: "Dhaka", fee: "", clinic: "",
+  name: "", specialty: "Allgemeinmedizin", location: "Berlin", fee: "", clinic: "",
   license: "", experience: "", bio: "", image: "",
 };
 
@@ -50,8 +50,8 @@ function OperatorInner() {
     setProfile(prof || null);
     if (prof) {
       setProfileForm({
-        name: prof.name || "", specialty: prof.specialty || "General Medicine",
-        location: prof.location || "Dhaka", fee: String(prof.fee || ""),
+        name: prof.name || "", specialty: prof.specialty || "Allgemeinmedizin",
+        location: prof.location || "Berlin", fee: String(prof.fee || ""),
         clinic: prof.clinic || "", license: prof.license || "",
         experience: prof.experience || "", bio: prof.bio || "", image: prof.image || "",
       });
@@ -139,7 +139,7 @@ function OperatorInner() {
           <form className="card" style={{ maxWidth: 760 }} onSubmit={saveProfile}>
             <h2 style={{ marginTop: 0 }}>{profile ? "Edit specialist profile" : "Create specialist profile"}</h2>
             <p className="meta">
-              New profiles start as <b>pending</b>. An admin reviews your BMDC licence, then you appear in public search with a Verified badge.
+              New profiles start as <b>pending</b>. An admin reviews your Approbation (medical licence), then you appear in public search with a Verified badge.
             </p>
             <div className="form-grid">
               <label className="field"><span>Full name</span>
@@ -152,12 +152,12 @@ function OperatorInner() {
                 <select className="input" value={profileForm.location} onChange={(e) => setProfileForm({ ...profileForm, location: e.target.value })}>
                   {CITIES.map((c) => <option key={c}>{c}</option>)}
                 </select></label>
-              <label className="field"><span>Consultation fee (৳)</span>
+              <label className="field"><span>Consultation fee (€)</span>
                 <input className="input" type="number" min="1" value={profileForm.fee} onChange={(e) => setProfileForm({ ...profileForm, fee: e.target.value })} required /></label>
               <label className="field"><span>Clinic / hospital</span>
                 <input className="input" value={profileForm.clinic} onChange={(e) => setProfileForm({ ...profileForm, clinic: e.target.value })} placeholder="e.g. Square Hospital, Panthapath" /></label>
-              <label className="field"><span>BMDC registration no.</span>
-                <input className="input" value={profileForm.license} onChange={(e) => setProfileForm({ ...profileForm, license: e.target.value })} placeholder="e.g. BMDC A-12345" /></label>
+              <label className="field"><span>Approbation / Ärztekammer no.</span>
+                <input className="input" value={profileForm.license} onChange={(e) => setProfileForm({ ...profileForm, license: e.target.value })} placeholder="e.g. Ärztekammer Berlin, Nr. 12345" /></label>
               <label className="field"><span>Experience</span>
                 <input className="input" value={profileForm.experience} onChange={(e) => setProfileForm({ ...profileForm, experience: e.target.value })} placeholder="e.g. 8 years" /></label>
               <label className="field"><span>Profile photo URL (optional)</span>
@@ -186,7 +186,7 @@ function OperatorInner() {
                   <input className="input" type="time" value={slotForm.startTime} onChange={(e) => setSlotForm({ ...slotForm, startTime: e.target.value })} required /></label>
                 <label className="field"><span>End time</span>
                   <input className="input" type="time" value={slotForm.endTime} onChange={(e) => setSlotForm({ ...slotForm, endTime: e.target.value })} required /></label>
-                <label className="field"><span>Fee (৳) — blank uses profile fee</span>
+                <label className="field"><span>Fee (€) — blank uses profile fee</span>
                   <input className="input" type="number" min="1" value={slotForm.fee} onChange={(e) => setSlotForm({ ...slotForm, fee: e.target.value })} placeholder={profile ? String(profile.fee) : ""} /></label>
               </div>
               <button className="btn btn-primary" disabled={creatingSlot || !profile}>
@@ -268,7 +268,7 @@ function OperatorInner() {
             <div className="stat-grid">
               {[
                 ["Total appointments", analytics?.totalAppointments ?? 0],
-                ["Revenue earned (৳)", (analytics?.revenue ?? 0).toLocaleString("en-IN")],
+                ["Revenue earned (€)", (analytics?.revenue ?? 0).toLocaleString("de-DE")],
                 ["Upcoming visits", analytics?.upcoming ?? 0],
                 ["Average rating", analytics ? `${analytics.averageRating}/5` : "—"],
               ].map(([label, value]) => (

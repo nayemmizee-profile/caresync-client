@@ -84,7 +84,7 @@ function DoctorsInner() {
           <div className="filterbar">
             <label className="field">
               <span>Search name, clinic or keyword</span>
-              <input className="input" placeholder="e.g. Maya, Square Hospital…" value={search} onChange={(e) => setSearch(e.target.value)} />
+              <input className="input" placeholder="e.g. Lena Fischer, Charité…" value={search} onChange={(e) => setSearch(e.target.value)} />
             </label>
             <label className="field">
               <span>Department</span>
@@ -101,7 +101,7 @@ function DoctorsInner() {
               </select>
             </label>
             <label className="field">
-              <span>Min fee (৳)</span>
+              <span>Min fee (€)</span>
               <input className="input" type="number" min="0" placeholder="Any" value={minFee} onChange={(e) => setMinFee(e.target.value)} />
             </label>
             <label className="field">
@@ -116,7 +116,7 @@ function DoctorsInner() {
             <button className="btn btn-primary" type="submit"><Search size={17} /> Search</button>
           </div>
           <label className="field" style={{ maxWidth: 200, margin: "14px 0 0" }}>
-            <span>Max fee (৳)</span>
+            <span>Max fee (€)</span>
             <input className="input" type="number" min="0" placeholder="Any" value={maxFee} onChange={(e) => setMaxFee(e.target.value)} />
           </label>
         </form>

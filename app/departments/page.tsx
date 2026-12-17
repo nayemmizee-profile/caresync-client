@@ -4,37 +4,37 @@ import { API_URL, DEPARTMENTS, type Doctor } from "../../lib/constants";
 import DoctorCard from "../../components/DoctorCard";
 
 const ICONS: Record<string, typeof HeartPulse> = {
-  Cardiology: HeartPulse,
-  Neurology: Brain,
-  Pediatrics: Baby,
-  Dermatology: Sparkles,
-  Orthopedics: Bone,
-  "General Medicine": Stethoscope,
+  Kardiologie: HeartPulse,
+  Neurologie: Brain,
+  Pädiatrie: Baby,
+  Dermatologie: Sparkles,
+  Orthopädie: Bone,
+  Allgemeinmedizin: Stethoscope,
 };
 
 const DETAILS: Record<string, { services: string[]; note: string }> = {
-  Cardiology: {
+  Kardiologie: {
     services: ["ECG & echocardiography review", "Hypertension & cholesterol management", "Heart-failure follow-up plans"],
     note: "Bring recent ECG/echo reports and your regular medicine list to your first visit.",
   },
-  Neurology: {
+  Neurologie: {
     services: ["Migraine & headache programs", "Epilepsy medicine review", "Stroke rehabilitation follow-up"],
     note: "Keep a symptom diary (sleep, triggers, duration) — it materially helps diagnosis.",
   },
-  Pediatrics: {
-    services: ["Newborn & infant check-ups", "Vaccination schedule planning", "Nutrition and growth monitoring"],
-    note: "Carry your child's vaccination card; weight and height are recorded at every visit.",
+  Pädiatrie: {
+    services: ["Newborn & infant check-ups (U-Untersuchungen)", "Vaccination schedule planning", "Nutrition and growth monitoring"],
+    note: "Carry your child's Impfpass (vaccination booklet); weight and height are recorded at every visit.",
   },
-  Dermatology: {
+  Dermatologie: {
     services: ["Acne, eczema & allergy care", "Hair-loss assessment", "Fungal infection treatment"],
     note: "Avoid starting new creams 48 hours before your visit so the doctor sees your skin as-is.",
   },
-  Orthopedics: {
+  Orthopädie: {
     services: ["Joint-pain assessment", "Sports injury care", "Fracture follow-up & rehab plans"],
     note: "Bring X-rays/MRI discs if you have them; mention any physiotherapy already done.",
   },
-  "General Medicine": {
-    services: ["Fever & infection assessment", "Diabetes / thyroid follow-up", "Preventive health screening"],
+  Allgemeinmedizin: {
+    services: ["Fever & infection assessment", "Diabetes / thyroid follow-up", "Preventive health screening (Check-up 35)"],
     note: "A good first stop when symptoms are unclear — you will be referred onward if needed.",
   },
 };
@@ -64,8 +64,8 @@ export default async function DepartmentsPage({
         <span className="eyebrow"><Building2 size={15} /> Clinics &amp; Departments</span>
         <h1 style={{ fontSize: "clamp(30px,4vw,40px)", margin: "0 0 8px" }}>Where care happens</h1>
         <p className="meta" style={{ fontSize: 16, maxWidth: 760 }}>
-          Six core departments, each staffed by BMDC-verified specialists at partner clinics across
-          Dhaka, Chattogram, Sylhet, Khulna, Rajshahi and Barishal. Select a department to see its doctors.
+          Six core departments, each staffed by Approbation-verified specialists at partner clinics across
+          Berlin, München, Hamburg, Köln, Frankfurt, Stuttgart and more. Select a department to see its doctors.
         </p>
 
         <div className="grid" style={{ marginTop: 30 }}>
