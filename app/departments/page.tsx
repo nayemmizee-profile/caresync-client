@@ -1,0 +1,2 @@
+import Navbar from "../../components/Navbar"; import Footer from "../../components/Footer";
+export default function Departments(){return <><Navbar/><main className="section page"><div className="container"><h1>Clinics & Departments</h1><div className="grid">{["Cardiology","Neurology","Pediatrics","Dermatology","Orthopedics","General Medicine"].map(x=><div className="card" key={x}><h3>{x}</h3><p>Consult verified specialists and book available care slots.</p></div>)}</div></div></main><Footer/></>}

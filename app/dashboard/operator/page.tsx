@@ -1,0 +1,7 @@
+"use client";
+import {useState} from "react";
+import Navbar from "../../../components/Navbar";
+export default function OperatorDashboard(){const [form,setForm]=useState({date:"",startTime:"",endTime:"",fee:"",mode:"Online"});const [message,setMessage]=useState("");
+ async function submit(e:React.FormEvent){e.preventDefault();const r=await fetch(`${process.env.NEXT_PUBLIC_API_URL||"http://localhost:4000"}/api/slots`,{method:"POST",credentials:"include",headers:{ "Content-Type":"application/json"},body:JSON.stringify({...form,fee:Number(form.fee)})});setMessage(r.ok?"Slot created":"Unable to create slot");}
+ return <><Navbar/><main className="page section"><div className="container"><h1>Operator dashboard</h1><form className="card" onSubmit={submit} style={{maxWidth:560}}><h2>Create consultation slot</h2><input type="date" value={form.date} onChange={e=>setForm({...form,date:e.target.value})} required/><input type="time" value={form.startTime} onChange={e=>setForm({...form,startTime:e.target.value})} required/><input type="time" value={form.endTime} onChange={e=>setForm({...form,endTime:e.target.value})} required/><input type="number" placeholder="Consultation fee" value={form.fee} onChange={e=>setForm({...form,fee:e.target.value})} required/><select value={form.mode} onChange={e=>setForm({...form,mode:e.target.value})}><option>Online</option><option>In-Person</option></select><button className="btn btn-primary">Create slot</button>{message&&<p>{message}</p>}</form></div></main></>;
+}

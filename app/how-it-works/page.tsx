@@ -1,0 +1,2 @@
+import Navbar from "../../components/Navbar";
+export default function How(){return <><Navbar/><main className="section page"><div className="container"><h1>How CareSync works</h1><div className="grid">{["Find a verified specialist","Choose an available slot","Complete secure payment","Attend your consultation"].map((x,i)=><div className="card" key={x}><h2>{i+1}</h2><p>{x}</p></div>)}</div></div></main></>}
